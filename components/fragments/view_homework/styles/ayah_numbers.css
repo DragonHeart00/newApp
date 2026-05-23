@@ -1,0 +1,69 @@
+/* Force all containers to use full width */
+.container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+.homework_text {
+    direction: rtl;
+}
+
+/* Performance optimization - CSS klasser for ayah rendering */
+.page-ayah-span {
+    font-size: 10px;
+    word-spacing: -0.15em;
+    letter-spacing: 0;
+    display: inline;
+    position: relative;
+    cursor: pointer;
+    padding: 0 0px;
+    transition: all 0.3s ease;
+}
+
+.page-ayah-span:hover {
+    background: rgba(212,175,55,0.15);
+    text-shadow: 0 0 8px rgba(212,175,55,0.4);
+}
+
+.ayah-number-marker {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    background: transparent;
+    border: 2px solid #d4af37;
+    border-radius: 50%;
+    margin: 0 5px;
+    vertical-align: middle;
+    position: relative;
+    box-shadow: 0 1px 3px rgba(212,175,55,0.3);
+}
+
+.ayah-number-inner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 18px;
+    height: 18px;
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+    opacity: 0.5;
+}
+
+.ayah-number-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #2c5530;
+    font-weight: 600;
+    font-size: 12px;
+    font-family: "Amiri Quran", serif;
+    z-index: 1;
+}

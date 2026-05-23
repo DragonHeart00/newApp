@@ -1,0 +1,118 @@
+/* Responsive Letter Grid for Excel Content */
+@media (max-width: 768px) {
+    .letters-grid {
+        /* Respekter laererens kolonner (--wl-cols), men max 2 paa tablet */
+        grid-template-columns: repeat(min(var(--wl-cols, 4), 2), 1fr) !important;
+        gap: 10px !important;
+        padding: 5px !important;
+    }
+    
+    .letter-card {
+        padding: 20px 10px !important;
+    }
+    
+    .letter-card .amiri-quran-regular {
+        font-size: 36px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .letters-grid {
+        /* Smaa skaerme: hoejst 1 kolonne af laererens valg */
+        grid-template-columns: repeat(min(var(--wl-cols, 4), 1), 1fr) !important;
+        gap: 8px !important;
+    }
+    
+    .letter-card {
+        padding: 15px 8px !important;
+    }
+    
+    .letter-card .amiri-quran-regular {
+        font-size: 32px !important;
+    }
+}
+
+/* Compact Ayah Layout - Mobile Optimization */
+@media (max-width: 768px) {
+    /* Remove all body/html padding for true 100% width */
+    body, html {
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+        overflow-x: hidden !important;
+    }
+    
+    /* Remove Bootstrap container padding */
+    .container, .container-fluid, .row, [class*="col-"] {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    
+    .modern-homework-container {
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    
+    .homework-content-card {
+        margin: 0 !important;
+        padding: 8px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        border-radius: 0 !important;
+    }
+    
+    .multiple-ayahs-container {
+        padding: 4px !important;
+        margin: 0 !important;
+        width: 100% !important;
+    }
+    
+    .ayah-range-container {
+        margin-bottom: 10px !important;
+        padding: 8px !important;
+        border-radius: 4px !important;
+        width: 100% !important;
+    }
+    
+    .single-verse-container {
+        margin-bottom: 6px !important;
+        padding: 8px !important;
+    }
+    
+    .range-header {
+        margin-bottom: 8px !important;
+    }
+    
+    .range-title {
+        font-size: 13px !important;
+        margin-bottom: 3px !important;
+    }
+    
+    .audio-hint {
+        font-size: 10px !important;
+    }
+}
+
+/* Smooth transition for letter cards */
+.letter-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.letter-card.playing {
+    animation: pulse 1s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: translateY(-5px) scale(1);
+    }
+    50% {
+        transform: translateY(-5px) scale(1.05);
+    }
+}
